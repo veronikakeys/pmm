@@ -1,6 +1,6 @@
 # Пакет для Google Doc: разбор + новое резюме + письмо + pitch
 
-> Источник: твой Google Doc «старое резюме» + Notion/кейсы/Aparthomes.  
+> Источник: твой Google Doc «старое резюме» + Notion/кейсы/агентство недвижимости на Пхукете.  
 > **Вакансию в сообщении не было** — CV заточено под **Senior PMM / Growth Lead · 300–400k ₽**.  
 > Пришли JD → сделаю v2 «1:1 под требования».
 
@@ -23,7 +23,7 @@
 | 1 | Summary без роли и без метрик |
 | 2 | «7 лет / 4+ PMM» занижает уровень при твоих кейсах |
 | 3 | **It's AI 2024–2025** стоит *ниже* 2019–2022 — хронология сломана |
-| 4 | **Нет Aparthomes** — крайний ownership выпал |
+| 4 | **Нет агентства недвижимости на Пхукете** — крайний ownership выпал |
 | 5 | «Прокачала стрессоустойчивость» — не для HR-сканера |
 | 6 | **English B1** + UAE/Istanbul/US-UK в одном CV — конфликт |
 | 7 | C0 / пп / ДРР без расшифровки — часть HR не поймёт |
@@ -54,7 +54,7 @@ veronikasergeevna17@yandex.ru · t.me/veronikakeys · linkedin.com/in/vovchinnik
 
 ### Profile
 
-Product Marketing & Growth, 8+ лет: GTM на рынках **РФ, Турции, ОАЭ, Таиланда**; CRO и pricing; координация команд **до ~10 человек** (in-house + подрядчики). Веду цикл end-to-end: research → positioning → channel → funnel → sales enablement → learnings.
+Product Marketing & Growth, 8+ лет: GTM на рынках **РФ, Турции, ОАЭ, Таиланда**; CRO и pricing; координация команд **до 15 человек** (in-house + подрядчики). Веду цикл end-to-end: research → positioning → channel → funnel → sales enablement → learnings.
 
 **Результаты:** конверсия сайта **2,3% → 4,6% (×2)**; **ДРР −5 п.п.**; средний чек проектирования **+50%**; GTM ОАЭ — unit-экономика тестового запуска сошлась; multi-channel growth в real estate (Phuket).
 
@@ -63,10 +63,10 @@ Product Marketing & Growth, 8+ лет: GTM на рынках **РФ, Турци�
 ### Опыт
 
 #### Marketing / Growth Lead  
-**Aparthomes** — агентство недвижимости · Phuket, Thailand · 2025 — н.в.
+**Агентство недвижимости на Пхукете** · Thailand · 2025 — н.в.
 
 - Владела маркетинговым контуром: Telegram, email, SMM, SEO + paid (контекст, таргет, TG-закупы).  
-- Собрала и координировала команду: in-house (email, SMM, ассистент TG/контент, SEO) и подрядчики (креатив, закупки, таргет, дизайн) — **до ~10 человек** в пике.  
+- Собрала и координировала команду: in-house (email, SMM, ассистент TG/контент, SEO) и подрядчики (креатив, закупки, таргет, дизайн) — **до 15 человек** в пике.  
 - Построила Telegram как систему лидогенерации и прогрева (ассистент + закупки + креатив); **метрики и бюджет — NDA** (раскрою на собеседовании).  
 - Приоритизировала каналы: в части — заметный рост; фиксировала, где ресурса не хватило до scale.
 
@@ -136,9 +136,9 @@ GTM · Positioning & Messaging · Growth experiments · CRO / A/B · Funnel & li
 
 | Было | Стало |
 |------|--------|
-| Занималась лидогенерацией | Multi-channel лидген (TG, paid, SMM); команда 5+подряд; метрики TG — NDA |
+| Занималась лидогенерацией | Multi-channel лидген (TG, paid, SMM); команда до 15; метрики TG — NDA |
 | Улучшала сайт | A/B 3 мес.: CR 2,3%→4,6%; ДРР −5 п.п. |
-| Работала с командой | Координация до ~10 (email, SMM, SEO, assistant + paid/design) |
+| Работала с командой | Координация до 15 (email, SMM, SEO, assistant + paid/design) |
 | Запускала рекламу | Paid + TG-закупы + гипотезы; приоритет каналов по unit-логике |
 
 **Какие цифры добрать (если можно):** monthly ad spend, CAC/CPL, lead→sale CR, It's AI paid users, Colife простой % baseline.
@@ -149,7 +149,7 @@ GTM · Positioning & Messaging · Growth experiments · CRO / A/B · Funnel & li
 
 Когда команда выходит на новый рынок или упирается в потолок воронки, обычно не хватает не «ещё креативов», а человека, который свяжет research, канал, лендинг, sales и команду в один цикл. Этим я и занимаюсь.
 
-За последние годы: GTM в ОАЭ (тестовый запуск с сошедшейся unit-экономикой), marketing-функция в Стамбуле, CRO ×2 и −5 п.п. ДРР, +50% к чеку в дизайн-студии, multi-channel growth в real estate на Пхукете с координацией до ~10 человек.
+За последние годы: GTM в ОАЭ (тестовый запуск с сошедшейся unit-экономикой), marketing-функция в Стамбуле, CRO ×2 и −5 п.п. ДРР, +50% к чеку в дизайн-студии, multi-channel growth в real estate на Пхукете с координацией до 15 человек.
 
 В **[Компания]** на роли **[PMM / Growth Lead]** мне близко **[1 факт о продукте/рынке]**. Мой козырь — **end-to-end ownership запусков и воронок**: гипотезы с цифрами и команда, которая их исполняет.
 
@@ -172,7 +172,7 @@ GTM · Positioning & Messaging · Growth experiments · CRO / A/B · Funnel & li
 
 1. **English B1** vs US/UK/UAE — честный ответ + план.  
 2. **Hop 2023** (Colife → Brainhub) — один нарратив: market expansion / project complete.  
-3. **NDA Aparthomes** — выучи one-pager цифр для call.  
+3. **NDA агентства недвижимости на Пхукете** — выучи one-pager цифр для call.  
 4. **Stakeholder soft** — STAR-история «настояла и выиграла».  
 5. Не позиционируй себя как **CMO** — Senior IC / Lead hands-on.  
 6. **It's AI** — одна метрика или «early PMF, focus on learning».  
@@ -184,7 +184,7 @@ GTM · Positioning & Messaging · Growth experiments · CRO / A/B · Funnel & li
 
 Пришли:
 1) **Текст вакансии** (целиком)  
-2) Точные **даты Aparthomes / It's AI**  
+2) Точные **даты агентства недвижимости на Пхукете / It's AI**  
 3) Можно ли **одну** публичную формулировку по TG (без 200/70/500k) — например «канал стал значимым источником pipeline»
 
 — и я перепишу Google Doc-версию **строго под JD**.

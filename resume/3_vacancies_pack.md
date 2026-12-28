@@ -1,7 +1,7 @@
 # 3 вакансии: честный fit + тексты под отклик
 
 Дата разбора: 2026-07-30  
-Кандидат: Вероника Овчинникова (опыт из Google Doc + Notion + Aparthomes)
+Кандидат: Вероника Овчинникова (опыт из Google Doc + Notion + агентство недвижимости на Пхукете)
 
 | # | Компания | Роль | Fit | Вилка vs твои 300–400k | Приоритет |
 |---|----------|------|-----|------------------------|-----------|
@@ -69,9 +69,9 @@ Remote · $ · international affiliate/travel
 | PMM lead / продукты + launches | It's AI 0→1, Remont.io 3 продукта, UAE launch, Lagoon |
 | Рост выручки | Colife «выручка в несезон»; De Club рекорд продаж; unit UAE |
 | Positioning / messaging | Brainhub переупаковка C0×2; De Club premium; It's AI |
-| GTM end-to-end | UAE turnkeyd, Istanbul 0→1, Aparthomes multi-channel |
+| GTM end-to-end | UAE turnkeyd, Istanbul 0→1, агентство недвижимости на Пхукете, multi-channel |
 | Research / custdev | Brainhub, Colife, De Club, UAE |
-| Команда | Aparthomes ~10; Colife собрала команду; менторство Remont.io |
+| Команда | агентство недвижимости на Пхукете, команда до 15; Colife собрала команду; менторство Remont.io |
 | Activation / funnel | AARRR De Club; CRO Flagman; Brainhub CR+5pp |
 | Data-driven | A/B, ДРР, unit, GA |
 | English B2 | **B1 — главный риск**, честный план |
@@ -167,7 +167,7 @@ Title: **Product Marketing Manager | Content · CJM · Growth**
 
 ### Порядок действий на этой неделе
 1. **Travelpayouts:** CV из пакета + cover выше + 5 stories на English  
-2. **Google Doc CV:** хронология It's AI → Aparthomes сверху; убрать «стрессоустойчивость»  
+2. **Google Doc CV:** хронология It's AI → агентство недвижимости на Пхукете сверху; убрать «стрессоустойчивость»  
 3. **Ozon:** только если ок вилка ~200–280k  
 4. **Т-Банк:** не приоритет без PM-нарратива  
 
@@ -245,7 +245,7 @@ Senior DS Product Manager · ML/LLM · Support Automation · Москва / remo
 | Positioning + research | ✅ сильный | ✅ |
 | AI workflows | ✅ Cursor/Claude/ChatGPT | ✅ |
 | Paid social | ✅ | ✅ |
-| Growth from zero | ✅ Aparthomes / It's AI | ✅ |
+| Growth from zero | ✅ агентство недвижимости на Пхукете / It's AI | ✅ |
 | **ЗП 180–220k** | Цель **300–400k** | ❌ |
 
 ### Вердикт
@@ -264,7 +264,7 @@ Senior DS Product Manager · ML/LLM · Support Automation · Москва / remo
 *(Полный JD с hh API недоступен; оценка по title + company + public snippets.)*
 
 ### Почему это интересно тебе
-- **PropTech / недвижимость** = Colife + Aparthomes + Remont.io/interiors  
+- **PropTech / недвижимость** = Colife + агентство недвижимости на Пхукете + Remont.io/interiors  
 - Senior **PMM** (не DS PM, не pure content)  
 - Domain love + skill track  
 - Вилка senior PMM в big RU tech часто **250–400k+** (обсуждается) — **в зоне желания**
@@ -287,7 +287,7 @@ Senior DS Product Manager · ML/LLM · Support Automation · Москва / remo
 Без полного JD — отклик с CV «Senior PMM · PropTech & multi-market GTM» + cover про недвижимость.
 
 ### Cover angle (Циан, черновик)
-> Недвижимость — рынок, где GTM ломается о доверие, unit-экономику объекта и путь клиента. Я как раз из этого: Colife (аренда, TR/AE), Aparthomes (Phuket growth + команда), Remont/De Club (запуски, CRO, pricing). Senior PMM в Циан — стык продукта и рынка, где сильна системность и измеряемый impact, не «посты ради постов».
+> Недвижимость — рынок, где GTM ломается о доверие, unit-экономику объекта и путь клиента. Я как раз из этого: Colife (аренда, TR/AE), агентство недвижимости на Пхукете (growth + команда), Remont/De Club (запуски, CRO, pricing). Senior PMM в Циан — стык продукта и рынка, где сильна системность и измеряемый impact, не «посты ради постов».
 
 ---
 
@@ -308,8 +308,8 @@ Senior DS Product Manager · ML/LLM · Support Automation · Москва / remo
 |--------------|-----------------|
 | 300–400k | Циан (возм.), Travelpayouts ($), не DataGo/Ozon-mid |
 | PMM / Growth systems | Циан, Travelpayouts, DataGo (content-growth) |
-| Ownership / team | Travelpayouts Lead, Aparthomes story, не DS PM |
-| Real estate / travel | **Циан**, Travelpayouts, Aparthomes narrative |
+| Ownership / team | Travelpayouts Lead, история агентства недвижимости на Пхукете, не DS PM |
+| Real estate / travel | **Циан**, Travelpayouts, история агентства недвижимости на Пхукете |
 | AI интерес | It's AI + tools; **не** Авито ML PM |
 | Remote | Travelpayouts, DataGo, частично Циан/Авито |
 

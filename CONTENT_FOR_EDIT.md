@@ -84,7 +84,7 @@ class: section cases
 
 01
 GTM · Growth · Real Estate · Team
-Apart Homes · недвижимость · Пхукет · 2025
+Агентство недвижимости на Пхукете · 2025
 
 Запуск системы роста в real estate
 
@@ -187,7 +187,7 @@ class: section experience
 
 2025–2026 · Real estate + travel 
 Marketing / Growth Lead
-Apart Homes · агентство недвижимости · Phuket remote
+Агентство недвижимости на Пхукете · remote
 Отвечала за маркетинговую стратегию, запуск новых каналов привлечения, сегментацию аудитории, SEO и развитие альтернативных источников лидогенерации.
 2024–2025 · AI
 Product Marketing Manager
@@ -461,7 +461,7 @@ class: section match
 берет ownership за направление и доводит гипотезы до измеримого результата;
 умеет работать в условиях неопределенности и быстро учится.
 Что приношу
-8+ лет · Colife, Aparthomes, Remont, De Club, It's AI
+8+ лет · Colife, агентство недвижимости на Пхукете, Remont, De Club, It's AI
 РФ, ОАЭ, Турция, Таиланд
 CRO ×2 · чек +50% · multi-market launches
 Эксперименты + честные learnings
