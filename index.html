@@ -22,13 +22,14 @@
   <link rel="icon" type="image/png" href="assets/brand/favicon.png" />
   <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.jpg" />
   <link rel="preload" href="assets/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" as="image" type="image/webp" href="assets/media/hero-bg.webp" imagesrcset="assets/media/hero-bg-600.webp 600w, assets/media/hero-bg.webp 900w" imagesizes="(max-width: 900px) 92vw, 440px" fetchpriority="high" />
+  <link rel="preload" as="image" type="image/webp" href="assets/media/hero-person.webp" imagesrcset="assets/media/hero-person-600.webp 600w, assets/media/hero-person.webp 900w" imagesizes="(max-width: 900px) 92vw, 440px" fetchpriority="high" />
   <link rel="stylesheet" href="css/fonts.css" />
   <link rel="stylesheet" href="css/styles.css" />
   <link rel="stylesheet" href="css/services.css" />
   <link rel="stylesheet" href="css/draft.css" />
   <link rel="stylesheet" href="css/home.css" />
   <link rel="stylesheet" href="css/v6.css" />
+  <link rel="stylesheet" href="css/tidy.css" />
   <!-- Yandex.Metrika counter (тот же счётчик, что на главной) -->
   <script type="text/javascript">
     (function (m, e, t, r, i, k, a) {
@@ -99,35 +100,8 @@
           </ul>
         </div>
 
-        <!-- Фото: одно изображение (без слоя-выреза). Карточки метрик привязаны к краям фото -->
         <figure class="v6-photo">
-          <img class="v6-photo__img" src="assets/media/hero-bg.webp" srcset="assets/media/hero-bg-600.webp 600w, assets/media/hero-bg.webp 900w" sizes="(max-width: 900px) 92vw, 440px" width="900" height="1200" alt="Вероника Овчинникова" fetchpriority="high" />
-          <!-- Motion-карточки из live: тексты те же. Анимация в css/v6.css (блок v6c) и js/v6-hero.js -->
-          <div class="v6-hcard v6-hcard--rev" aria-hidden="true">
-            <p class="v6-hcard__head">Рост выручки<svg class="v6-hcard__up" viewBox="0 0 16 16"><path d="M8 13V3M3.5 7.5L8 3l4.5 4.5"/></svg></p>
-            <svg class="v6-rev" viewBox="0 0 160 52" preserveAspectRatio="none">
-              <g class="v6-rev__bars"><rect x="6" y="40" width="14" height="12" rx="3"/><rect x="30" y="36" width="14" height="16" rx="3"/><rect x="54" y="30" width="14" height="22" rx="3"/><rect x="78" y="26" width="14" height="26" rx="3"/><rect x="102" y="18" width="14" height="34" rx="3"/><rect x="126" y="10" width="14" height="42" rx="3"/></g>
-              <path class="v6-rev__line" pathLength="1" d="M13 40 L37 35 L61 30 L85 25 L109 17 L133 9"/>
-              <circle class="v6-rev__dot" cx="133" cy="9" r="3.5"/>
-            </svg>
-          </div>
-          <div class="v6-hcard v6-hcard--pay" aria-hidden="true">
-            <p class="v6-hcard__head">Окупаемость</p>
-            <svg class="v6-pay" viewBox="0 0 160 52" preserveAspectRatio="none">
-              <path class="v6-pay__minus" pathLength="1" d="M4 28 C 20 46, 44 48, 66 38 S 84 30, 92 28"/>
-              <path class="v6-pay__plus" pathLength="1" d="M92 28 C 108 22, 128 12, 156 4"/>
-              <circle class="v6-pay__dot" cx="92" cy="28" r="4"/>
-            </svg>
-            <p class="v6-hcard__cap">2 месяца</p>
-          </div>
-          <div class="v6-hcard v6-hcard--crm" aria-hidden="true">
-            <p class="v6-hcard__head">CRM · заявки<span class="v6-hcard__live"></span></p>
-            <div class="v6-crm__win"><ul class="v6-crm is-intro" id="v6Crm">
-              <li><span><b>Просмотр апартаментов</b><small>Сайт · 2 мин</small></span><em>Новая</em></li>
-              <li><span><b>Аренда виллы</b><small>Telegram · 9 мин</small></span><em>Новая</em></li>
-              <li><span><b>Дизайн-проект</b><small>Instagram · 14 мин</small></span><em>Новая</em></li>
-            </ul></div>
-          </div>
+          <img class="v6-photo__img" src="assets/media/hero-person.webp" srcset="assets/media/hero-person-600.webp 600w, assets/media/hero-person.webp 900w" sizes="(max-width: 900px) 92vw, 440px" width="900" height="1200" alt="Вероника Овчинникова" fetchpriority="high" />
         </figure>
       </div>
     </section>
@@ -364,6 +338,5 @@
 
   <script src="js/main.js" defer></script>
   <script src="js/home.js" defer></script>
-  <script src="js/v6-hero.js" defer></script>
 </body>
 </html>
