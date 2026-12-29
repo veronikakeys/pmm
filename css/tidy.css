@@ -212,7 +212,18 @@ p { text-wrap: pretty; }
   transform-origin: 54% 16%;
 }
 
-.dz .sv-hero__cta { margin-top: var(--space-3); }
+.dz .sv-hero__cta { margin-top: var(--space-3); align-items: flex-start; }
+.dz-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+.dz-hero__actions .btn--ghost {
+  background: transparent;
+  border-color: var(--border-strong);
+  color: var(--sv-ink, var(--text));
+}
 .dz-stats {
   margin-top: var(--space-3);
   padding-top: var(--space-2);
@@ -224,6 +235,8 @@ p { text-wrap: pretty; }
 .dz-hero__note { max-width: 16em; margin-inline: 0; text-align: left; align-self: flex-start; }
 @media (max-width: 900px) {
   .dz .sv-hero__cta { align-items: stretch; }
+  .dz-hero__actions { flex-direction: column; align-items: stretch; width: 100%; }
+  .dz-hero__actions .sv-btn { width: 100%; }
   .dz-hero__note { max-width: none; width: 100%; }
 }
 
